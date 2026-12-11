@@ -12,6 +12,9 @@
   <p>
     <strong>Kamu</strong> ✨ <strong>Aku</strong><br />
     <span>Selamanya bersama di setiap langkah</span>
+    <span>Lebih lembut lagi ya sayangg ke Aku ❤️</span>
+    <span>Lebih Sabar lagi dan jangan Cuek tuh inget ya Cantikk❤️</span>
+    <span>Aku sayang kamu❤️ Lope-lope se-kebon buat kamu beb❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️</span>
   </p>
 
   <p>
