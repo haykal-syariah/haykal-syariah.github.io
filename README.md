@@ -1,5 +1,5 @@
 # haykal-syariah.github.io
-```html
+
 <div align="center">
   <h1>❤️ I Love You Syari'ah sayanggg❤️</h1>
   <p><em>Untuk seseorang yang selalu membuat hari-hariku lebih berwarna</em></p>
@@ -19,4 +19,4 @@
     <img src="https://img.shields.io/badge/Love%20Level-100%25-c9184a?style=for-the-badge" alt="Love Level" />
   </p>
 </div>
-```
+
