@@ -6,7 +6,7 @@ const CONFIG = {
   location:
     "Jl. Tipar Cakung RT. 011/08 (Jembatan Tinggi), Cakung Barat, Cakung, Jakarta Timur",
   whatsapp: "6283806605069", // nomor tujuan RSVP, format 62...
-  music: "music/arabic-song.mp3", // contoh: 'music.mp3'. Kosongkan untuk memakai melodi bawaan
+  music: "music/WEDDING NASHEED.mp3", // contoh: 'music.mp3'. Kosongkan untuk memakai melodi bawaan
 };
 const $ = (id) => document.getElementById(id);
 const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
