@@ -95,13 +95,16 @@ tick(); setInterval(tick, 1000);
 
 // Peta & kalender
 const mapUrl = CONFIG.mapUrl || 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(CONFIG.location);
-['mapBtn', 'mapBtn2'].forEach(id => { const el = $(id); if (el) el.href = mapUrl; });
+document.querySelectorAll('[id^="mapBtn"]').forEach(el => { el.href = mapUrl; el.target = '_blank'; el.rel = 'noopener'; });
 const fmt = d => d.toISOString().replace(/[-:]|\.\d{3}/g, '');
 const cal = (t, s, e) => 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(t) +
   '&dates=' + fmt(s) + '/' + fmt(e) + '&location=' + encodeURIComponent(CONFIG.location);
-const c1 = $('calBtn'), c2 = $('calBtn2');
-if (c1) c1.href = cal('Akad ' + CONFIG.title, CONFIG.akadStart, CONFIG.akadEnd);
-if (c2) c2.href = cal('Resepsi ' + CONFIG.title, CONFIG.eventStart, CONFIG.eventEnd);
+// Tombol kalender pertama = Akad, kedua = Resepsi (tetap jalan walau id-nya sama)
+const calLinks = [
+  cal('Akad ' + CONFIG.title, CONFIG.akadStart, CONFIG.akadEnd),
+  cal('Resepsi ' + CONFIG.title, CONFIG.eventStart, CONFIG.eventEnd)
+];
+document.querySelectorAll('[id^="calBtn"]').forEach((el, i) => { el.href = calLinks[i] || calLinks[1]; el.target = '_blank'; el.rel = 'noopener'; });
 
 // Salin nomor rekening
 document.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', () => {
