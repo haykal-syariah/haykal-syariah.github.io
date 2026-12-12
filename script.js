@@ -161,6 +161,16 @@ $("calBtn").href =
   "&location=" +
   encodeURIComponent(CONFIG.location);
 
+$("calBtn2").href =
+  "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" +
+  encodeURIComponent(CONFIG.title) +
+  "&dates=" +
+  fmt(CONFIG.eventStart) +
+  "/" +
+  fmt(CONFIG.eventEnd) +
+  "&location=" +
+  encodeURIComponent(CONFIG.location);
+
 // Salin nomor rekening
 document.querySelectorAll("[data-copy]").forEach((b) =>
   b.addEventListener("click", () => {
