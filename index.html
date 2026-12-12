@@ -1,223 +1,145 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="id">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>The Wedding Of - Syari'ah & Haykal</title>
-    <meta
-      name="description"
-      content="Minggu, 20 Desember 2026 - Jl. Tipar Cakung RT. 011/08 (Jembatan Tinggi), Cakung Barat, Jakarta Timur."
-    />
-    <meta name="theme-color" content="#2a0f14" />
-    <meta property="og:title" content="The Wedding Of - Syari'ah & Haykal" />
-    <meta
-      property="og:description"
-      content="Kami mengundang Bapak/Ibu/Saudara/i untuk hadir di hari bahagia kami, Minggu 20 Desember 2026."
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Jost:wght@300;400;500&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="style.css" />
-    <link
-      rel="icon"
-      type="image/svg+xml"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E❤️%3C/text%3E%3C/svg%3E"
-    />
-  </head>
-  <body class="locked">
-    <canvas id="dust" aria-hidden="true"></canvas>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Wedding Of - Syari'ah & Haykal</title>
+<meta name="description" content="Minggu, 20 Desember 2026 - Jl. Tipar Cakung RT. 011/08 (Jembatan Tinggi), Cakung Barat, Jakarta Timur.">
+<meta name="theme-color" content="#2a0f14">
+<meta property="og:title" content="The Wedding Of - Syari'ah & Haykal">
+<meta property="og:description" content="Kami mengundang Bapak/Ibu/Saudara/i untuk hadir di hari bahagia kami, Minggu 20 Desember 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+<canvas id="dust" aria-hidden="true"></canvas>
 
-    <!-- COVER -->
-    <section id="cover">
-      <div class="door l"></div>
-      <div class="door r"></div>
-      <div class="cover-box">
-        <p class="small">The Wedding Of</p>
-        <h1 class="names"><span>Syari'ah</span><i>&</i><span>Haykal</span></h1>
-        <p class="small">Minggu · 20 Desember 2026</p>
-        <div class="guest">
-          <p>Kepada Yth. Bapak/Ibu/Saudara/i</p>
-          <h2 id="guestName"></h2>
-        </div>
-        <button id="openBtn" class="btn">Buka Undangan</button>
-      </div>
-    </section>
-
-    <main>
-      <!-- HERO -->
-      <section class="hero" id="hero">
-        <div class="frame"></div>
-        <p class="small">Kami Yang Berbahagia</p>
-        <h1 class="names big-names">
-          <span>Syari'ah</span><i>&</i><span>Haykal Mustaghfiri</span>
-        </h1>
-        <p class="date">20 · 12 · 2026</p>
-        <div id="countdown" class="countdown" aria-live="polite">
-          <div><b id="cd-d">0</b><small>Hari</small></div>
-          <div><b id="cd-h">0</b><small>Jam</small></div>
-          <div><b id="cd-m">0</b><small>Menit</small></div>
-          <div><b id="cd-s">0</b><small>Detik</small></div>
-        </div>
-        <span class="scroll" aria-hidden="true"></span>
-      </section>
-
-      <!-- AYAT -->
-      <section class="sec ayat">
-        <p class="salam reveal">Assalamualaikum Wr. Wb.</p>
-        <div class="orn reveal" aria-hidden="true"><i></i><b>❖</b><i></i></div>
-        <blockquote class="reveal">
-          “Di antara tanda-tanda (kebesaran)-Nya ialah bahwa Dia menciptakan
-          pasangan-pasangan untukmu dari (jenis) dirimu sendiri agar kamu merasa
-          tenteram kepadanya. Dia menjadikan di antaramu rasa cinta dan kasih
-          sayang. Sesungguhnya pada yang demikian itu benar-benar terdapat
-          tanda-tanda (kebesaran Allah) bagi kaum yang berpikir.”
-          <cite>Surah Ar-Rum Ayat 21</cite>
-        </blockquote>
-        <p class="reveal">
-          Tanpa mengurangi rasa hormat, kami mengundang Bapak/Ibu/Saudara/i
-          untuk menghadiri pernikahan kami.
-        </p>
-      </section>
-
-      <!-- MEMPELAI -->
-      <section class="sec couple">
-        <div class="person reveal" data-a="left">
-          <div class="arch"><span>S</span></div>
-          <h2 class="script">Syari'ah</h2>
-          <p>Putri ke 2 dari<br /><strong>Bpk. Moch Syuaeb & Ibu Halima</strong></p>
-        </div>
-        <div class="amp reveal" data-a="zoom">&</div>
-        <div class="person reveal" data-a="right">
-          <div class="arch"><span>H</span></div>
-          <h2 class="script">Haykal Mustaghfiri</h2>
-          <p>Putra ke 1 dari<br /><strong>Bpk. Ust. Rohimudin Sudimroh & Ibu Iis Aisyah AS</strong></p>
-        </div>
-      </section>
-
-      <!-- ACARA -->
-      <section class="sec event">
-        <h2 class="title reveal">Waktu & Tempat</h2>
-        <div class="card reveal" data-a="zoom">
-          <em class="c1"></em><em class="c2"></em><em class="c3"></em
-          ><em class="c4"></em>
-          <h3 class="script">Akad Pernikahan</h3>
-          <p class="big">Minggu, 20 Desember 2026</p>
-          <p>Pukul 09.00 WIB - selesai</p>
-          <div class="orn" aria-hidden="true"><i></i><b>❖</b><i></i></div>
-          <p class="addr">
-            Jl. Tipar Cakung RT. 011/08 (Jembatan Tinggi)<br />Kel. Cakung
-            Barat, Kec. Cakung<br />Jakarta Timur
-          </p>
-          <div class="actions">
-            <a class="btn" id="mapBtn" target="_blank" rel="noopener"
-              >Lihat Lokasi</a
-            >
-            <a class="btn ghost" id="calBtn" target="_blank" rel="noopener"
-              >Simpan ke Kalender</a
-            >
-          </div>
-        </div>
-        <div class="card reveal" data-a="zoom">
-          <em class="c1"></em><em class="c2"></em><em class="c3"></em
-          ><em class="c4"></em>
-          <h3 class="script">Resepsi Pernikahan</h3>
-          <p class="big">Minggu, 20 Desember 2026</p>
-          <p>Pukul 10.00 WIB - selesai</p>
-          <div class="orn" aria-hidden="true"><i></i><b>❖</b><i></i></div>
-          <p class="addr">
-            Jl. Tipar Cakung RT. 011/08 (Jembatan Tinggi)<br />Kel. Cakung
-            Barat, Kec. Cakung<br />Jakarta Timur
-          </p>
-          <div class="actions">
-            <a class="btn" id="mapBtn2" target="_blank" rel="noopener"
-              >Lihat Lokasi</a
-            >
-            <a class="btn ghost" id="calBtn" target="_blank" rel="noopener"
-              >Simpan ke Kalender</a
-            >
-          </div>
-        </div>
-      </section>
-
-      <!-- HADIAH -->
-      <section class="sec gift">
-        <h2 class="title reveal">Tanda Kasih</h2>
-        <p class="reveal">
-          Doa restu Anda sudah cukup bagi kami. Bila ingin berbagi tanda kasih,
-          dapat melalui:
-        </p>
-        <div class="banks">
-          <div class="bank reveal" data-a="left">
-            <h3 class="script">Mempelai Pria</h3>
-            <small>Bank BNI a.n. Haykal Mustaghfiri</small>
-            <b id="accPria">0407737599</b>
-            <button class="btn ghost" type="button" data-copy="accPria">
-              Salin rekening
-            </button>
-          </div>
-          <div class="bank reveal" data-a="right">
-            <h3 class="script">Mempelai Wanita</h3>
-            <small>Bank BCA a.n. Syari'ah</small>
-            <b id="accWanita">8710274194</b>
-            <button class="btn ghost" type="button" data-copy="accWanita">
-              Salin rekening
-            </button>
-          </div>
-        </div>
-      </section>
-
-      <!-- RSVP -->
-      <section class="sec rsvp">
-        <h2 class="title reveal">Konfirmasi Kehadiran</h2>
-        <form id="rsvpForm" class="reveal">
-          <label>Nama <input type="text" id="rName" required /></label>
-          <label
-            >Kehadiran
-            <select id="rStatus">
-              <option>Hadir</option>
-              <option>Tidak Hadir</option>
-              <option>Masih Ragu</option>
-            </select>
-          </label>
-          <label
-            >Jumlah tamu
-            <input type="number" id="rCount" min="1" max="10" value="1"
-          /></label>
-          <label>Ucapan & doa <textarea id="rMsg" rows="3"></textarea></label>
-          <button class="btn" type="submit">Kirim via WhatsApp</button>
-        </form>
-        <ul id="wishes" class="wishes"></ul>
-      </section>
-
-      <!-- PENUTUP -->
-      <footer class="sec closing">
-        <p class="reveal">
-          Merupakan kehormatan dan kebahagiaan bagi kami apabila
-          Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.
-        </p>
-        <p class="salam reveal">Wassalamualaikum Wr. Wb.</p>
-        <h2 class="script huge reveal" data-a="zoom">Syari'ah & Haykal</h2>
-      </footer>
-    </main>
-
-    <div id="toast" role="status"></div>
-    <div id="player" class="player" role="group" aria-label="Pemutar musik">
-      <button id="musicBtn" type="button" aria-label="Putar musik">▶</button>
-      <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-      <input
-        id="vol"
-        type="range"
-        min="0"
-        max="1"
-        step=".05"
-        value=".6"
-        aria-label="Volume"
-      />
+<!-- COVER -->
+<section id="cover">
+  <div class="door l"></div><div class="door r"></div>
+  <div class="cover-box">
+    <p class="small">The Wedding Of</p>
+    <h1 class="names"><span>Syari'ah</span><i>&</i><span>Haykal</span></h1>
+    <p class="small">Minggu · 20 Desember 2026</p>
+    <div class="guest">
+      <p>Kepada Yth. Bapak/Ibu/Saudara/i</p>
+      <h2 id="guestName"></h2>
     </div>
-    <audio id="bgm" loop preload="none"></audio>
-    <script src="script.js"></script>
-  </body>
+    <button id="openBtn" class="btn">Buka Undangan</button>
+  </div>
+</section>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="frame"></div>
+    <p class="small">Kami Menikah</p>
+    <h1 class="names big-names"><span>Syari'ah</span><i>&</i><span>Haykal</span></h1>
+    <p class="date">20 · 12 · 2026</p>
+    <div id="countdown" class="countdown" aria-live="polite">
+      <div><b id="cd-d">0</b><small>Hari</small></div>
+      <div><b id="cd-h">0</b><small>Jam</small></div>
+      <div><b id="cd-m">0</b><small>Menit</small></div>
+      <div><b id="cd-s">0</b><small>Detik</small></div>
+    </div>
+    <span class="scroll" aria-hidden="true"></span>
+  </section>
+
+  <!-- AYAT -->
+  <section class="sec ayat">
+    <p class="salam reveal">Assalamualaikum Wr. Wb.</p>
+    <div class="orn reveal" aria-hidden="true"><i></i><b>❖</b><i></i></div>
+    <blockquote class="reveal">
+      “Di antara tanda-tanda (kebesaran)-Nya ialah bahwa Dia menciptakan pasangan-pasangan untukmu dari (jenis) dirimu sendiri agar kamu merasa tenteram kepadanya. Dia menjadikan di antaramu rasa cinta dan kasih sayang. Sesungguhnya pada yang demikian itu benar-benar terdapat tanda-tanda (kebesaran Allah) bagi kaum yang berpikir.”
+      <cite>Surah Ar-Rum Ayat 21</cite>
+    </blockquote>
+    <p class="reveal">Tanpa mengurangi rasa hormat, kami mengundang Bapak/Ibu/Saudara/i untuk menghadiri pernikahan kami.</p>
+  </section>
+
+  <!-- MEMPELAI -->
+  <section class="sec couple">
+    <div class="person reveal" data-a="left">
+      <div class="arch"><span>S</span></div>
+      <h2 class="script">Syari'ah</h2>
+      <p>Putri dari<br><strong>Bapak … & Ibu …</strong></p>
+    </div>
+    <div class="amp reveal" data-a="zoom">&</div>
+    <div class="person reveal" data-a="right">
+      <div class="arch"><span>H</span></div>
+      <h2 class="script">Haykal</h2>
+      <p>Putra dari<br><strong>Bapak … & Ibu …</strong></p>
+    </div>
+  </section>
+
+  <!-- ACARA -->
+  <section class="sec event">
+    <h2 class="title reveal">Waktu & Tempat</h2>
+    <div class="card reveal" data-a="zoom">
+      <em class="c1"></em><em class="c2"></em><em class="c3"></em><em class="c4"></em>
+      <h3 class="script">Resepsi Pernikahan</h3>
+      <p class="big">Minggu, 20 Desember 2026</p>
+      <p>Pukul 10.00 WIB - selesai</p>
+      <div class="orn" aria-hidden="true"><i></i><b>❖</b><i></i></div>
+      <p class="addr">Jl. Tipar Cakung RT. 011/08 (Jembatan Tinggi)<br>Kel. Cakung Barat, Kec. Cakung<br>Jakarta Timur</p>
+      <div class="actions">
+        <a class="btn" id="mapBtn" target="_blank" rel="noopener">Lihat Lokasi</a>
+        <a class="btn ghost" id="calBtn" target="_blank" rel="noopener">Simpan ke Kalender</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- HADIAH -->
+  <section class="sec gift">
+    <h2 class="title reveal">Tanda Kasih</h2>
+    <p class="reveal">Doa restu Anda sudah cukup bagi kami. Bila ingin berbagi tanda kasih, dapat melalui:</p>
+    <div class="banks">
+      <div class="bank reveal" data-a="left">
+        <h3 class="script">Mempelai Pria</h3>
+        <small>Bank … a.n. Haykal</small>
+        <b id="accPria">0000 0000 0000</b>
+        <button class="btn ghost" type="button" data-copy="accPria">Salin rekening</button>
+      </div>
+      <div class="bank reveal" data-a="right">
+        <h3 class="script">Mempelai Wanita</h3>
+        <small>Bank … a.n. Syari'ah</small>
+        <b id="accWanita">0000 0000 0000</b>
+        <button class="btn ghost" type="button" data-copy="accWanita">Salin rekening</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- RSVP -->
+  <section class="sec rsvp">
+    <h2 class="title reveal">Konfirmasi Kehadiran</h2>
+    <form id="rsvpForm" class="reveal">
+      <label>Nama <input type="text" id="rName" required></label>
+      <label>Kehadiran
+        <select id="rStatus"><option>Hadir</option><option>Tidak Hadir</option><option>Masih Ragu</option></select>
+      </label>
+      <label>Jumlah tamu <input type="number" id="rCount" min="1" max="10" value="1"></label>
+      <label>Ucapan & doa <textarea id="rMsg" rows="3"></textarea></label>
+      <button class="btn" type="submit">Kirim via WhatsApp</button>
+    </form>
+    <ul id="wishes" class="wishes"></ul>
+  </section>
+
+  <!-- PENUTUP -->
+  <footer class="sec closing">
+    <p class="reveal">Merupakan kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.</p>
+    <p class="salam reveal">Wassalamualaikum Wr. Wb.</p>
+    <h2 class="script huge reveal" data-a="zoom">Syari'ah & Haykal</h2>
+  </footer>
+</main>
+
+<div id="toast" role="status"></div>
+<div id="player" class="player" role="group" aria-label="Pemutar musik">
+  <button id="musicBtn" type="button" aria-label="Putar musik">▶</button>
+  <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  <input id="vol" type="range" min="0" max="1" step=".05" value=".6" aria-label="Volume">
+</div>
+<audio id="bgm" loop preload="none"></audio>
+<script src="script.js"></script>
+</body>
 </html>
