@@ -151,7 +151,9 @@ setInterval(tick, 1000);
 
 const fmt = (d) => d.toISOString().replace(/[-:]|\.\d{3}/g, "");
 
-$("calBtn").href =
+const fmt = (d) => d.toISOString().replace(/[-:]|\.\d{3}/g, "");
+
+const calendarUrl =
   "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" +
   encodeURIComponent(CONFIG.title) +
   "&dates=" +
@@ -161,15 +163,14 @@ $("calBtn").href =
   "&location=" +
   encodeURIComponent(CONFIG.location);
 
-$("calBtn2").href =
-  "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" +
-  encodeURIComponent(CONFIG.title) +
-  "&dates=" +
-  fmt(CONFIG.eventStart) +
-  "/" +
-  fmt(CONFIG.eventEnd) +
-  "&location=" +
-  encodeURIComponent(CONFIG.location);
+["calBtn", "calBtn2"].forEach((id) => {
+  const btn = $(id);
+  if (btn) {
+    btn.href = calendarUrl;
+    btn.target = "_blank";
+    btn.rel = "noopener noreferrer";
+  }
+});
 
 // Salin nomor rekening
 document.querySelectorAll("[data-copy]").forEach((b) =>
