@@ -140,7 +140,27 @@ setInterval(tick, 1000);
 // $('mapBtn').href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(CONFIG.location);
 // const fmt = d => d.toISOString().replace(/[-:]|\.\d{3}/g, '');
 
-$("mapBtn").href = "https://maps.app.goo.gl/pMLDzAMZPtutG6Av9";
+// $("mapBtn").href = "https://maps.app.goo.gl/pMLDzAMZPtutG6Av9";
+// const fmt = (d) => d.toISOString().replace(/[-:]|\.\d{3}/g, "");
+// $("calBtn").href =
+//   "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" +
+//   encodeURIComponent(CONFIG.title) +
+//   "&dates=" +
+//   fmt(CONFIG.eventStart) +
+//   "/" +
+//   fmt(CONFIG.eventEnd) +
+//   "&location=" +
+//   encodeURIComponent(CONFIG.location);
+
+const mapUrl = "https://maps.app.goo.gl/pMLDzAMZPtutG6Av9";
+["mapBtn", "mapBtn2"].forEach((id) => {
+  const btn = $(id);
+  if (btn) {
+    btn.href = mapUrl;
+    btn.target = "_blank";
+    btn.rel = "noopener noreferrer";
+  }
+});
 const fmt = (d) => d.toISOString().replace(/[-:]|\.\d{3}/g, "");
 $("calBtn").href =
   "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" +
