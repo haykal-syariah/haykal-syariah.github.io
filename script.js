@@ -151,8 +151,6 @@ setInterval(tick, 1000);
 
 const fmt = (d) => d.toISOString().replace(/[-:]|\.\d{3}/g, "");
 
-const fmt = (d) => d.toISOString().replace(/[-:]|\.\d{3}/g, "");
-
 const calendarUrl =
   "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" +
   encodeURIComponent(CONFIG.title) +
